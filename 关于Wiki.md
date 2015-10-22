@@ -1,0 +1,3 @@
+这里是我的一些文摘和记录，鉴于我在没有OneNote&AppleNote使用的同时，又不想染指EverNote那个烂摊子，曲折的使用了Github的Wiki页面来存放这些临时的东西。
+
+EOF
